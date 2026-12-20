@@ -42,8 +42,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .right claude-share{--claude-color:#fff;--claude-background:#4a4c52;--claude-radius:999px;--claude-height:40px}
 .hero{padding:clamp(16px,4vw,48px) 16px clamp(36px,6vw,64px)}
 .hg{display:grid;gap:32px;align-items:center}@media(min-width:900px){.hg{grid-template-columns:1fr 1.1fr;gap:56px}}
-.av{width:104px;height:104px;border-radius:50%;object-fit:cover;display:block;box-shadow:0 0 0 4px #fff,0 0 0 5px var(--line);margin-bottom:18px}
-.badge{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;border-radius:999px;padding:6px 14px 6px 10px;font-size:14px;font-weight:600;margin-bottom:14px}.badge svg{width:18px;height:18px;color:#f2c14e}
+.av{width:96px;height:96px;border-radius:50%;object-fit:cover;display:block;box-shadow:0 0 0 4px #fff,0 0 0 5px var(--line)}
+.idrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-bottom:20px}.idrow .av{margin:0}
+.award{display:flex;align-items:center;gap:10px;padding:8px 18px 8px 8px;border-radius:20px;background:linear-gradient(135deg,#fdf8ec,#f4e8c8);border:1px solid #e8d6a4}
+.award svg{width:62px;height:62px;flex:none}.award b{display:block;font-size:16px;color:#5a4410;line-height:1.25}.award span{display:block;font-size:13px;color:#7d6526;font-weight:500}
 h1{font-size:clamp(40px,7.4vw,64px);line-height:1.03;font-weight:700;letter-spacing:-.035em}
 .role{font-weight:600;margin:8px 0 0;color:var(--ink)}
 .intro{color:var(--mute);margin:10px 0 22px;max-width:34ch;font-size:18px}
@@ -65,8 +67,8 @@ h1{font-size:clamp(40px,7.4vw,64px);line-height:1.03;font-weight:700;letter-spac
   <div class="hero">
     <div class="w hg">
       <div>
-        <img class="av" src="img/matt.jpg" alt="Matt" width="104" height="104">
-        <div class="badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 15.4l-5.2 2.7 1-5.8L3.5 8.2l5.9-.9z"/></svg><span data-i="badge">sgcarmart Premium Dealer 2027</span></div>
+        <div class="idrow"><img class="av" src="img/matt.jpg" alt="Matt" width="104" height="104">
+        <div class="award"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0bd62"/><stop offset="1" stop-color="#b8892c"/></linearGradient></defs><g fill="url(#gd)"><ellipse cx="26.0" cy="55.2" rx="2.3" ry="5" transform="rotate(-193 26.0 55.2)"/><ellipse cx="19.1" cy="52.1" rx="2.3" ry="5" transform="rotate(-174 19.1 52.1)"/><ellipse cx="13.6" cy="46.8" rx="2.3" ry="5" transform="rotate(-155 13.6 46.8)"/><ellipse cx="10.1" cy="40.1" rx="2.3" ry="5" transform="rotate(-136 10.1 40.1)"/><ellipse cx="9.0" cy="32.6" rx="2.3" ry="5" transform="rotate(-117 9.0 32.6)"/><ellipse cx="10.4" cy="25.1" rx="2.3" ry="5" transform="rotate(-98 10.4 25.1)"/><ellipse cx="14.1" cy="18.5" rx="2.3" ry="5" transform="rotate(-79 14.1 18.5)"/><ellipse cx="38.0" cy="55.2" rx="2.3" ry="5" transform="rotate(373 38.0 55.2)"/><ellipse cx="44.9" cy="52.1" rx="2.3" ry="5" transform="rotate(354 44.9 52.1)"/><ellipse cx="50.4" cy="46.8" rx="2.3" ry="5" transform="rotate(335 50.4 46.8)"/><ellipse cx="53.9" cy="40.1" rx="2.3" ry="5" transform="rotate(316 53.9 40.1)"/><ellipse cx="55.0" cy="32.6" rx="2.3" ry="5" transform="rotate(297 55.0 32.6)"/><ellipse cx="53.6" cy="25.1" rx="2.3" ry="5" transform="rotate(278 53.6 25.1)"/><ellipse cx="49.9" cy="18.5" rx="2.3" ry="5" transform="rotate(259 49.9 18.5)"/></g><text x="32" y="36" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="19" fill="#8a6418">12</text><text x="32" y="46" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="6.5" letter-spacing=".6" fill="#8a6418">YEARS</text></svg><div><b data-i="aw_t">Premium Dealer 2027</b><span data-i="aw_s">sgcarmart · Winner for 12 years</span></div></div></div>
         <h1 data-i="hi">Hi, I'm Matt.</h1>
         <p class="role" data-i="role">Car sales consultant at Hua Yang</p>
         <p class="intro" data-i="intro">Buying, selling or renewing your COE? WhatsApp me. I reply fast.</p>
@@ -111,16 +113,57 @@ body{padding-bottom:78px}
 </style>
 <div class="trust">
   <ul>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 10"/></svg><span data-i="tr0">sgcarmart Premium Dealer, winner for 12 years</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 10"/></svg><span data-i="tr0">No hard selling, just honest advice</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 10"/></svg><span data-i="tr1">Real showroom at #04-22 Carros Centre</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 10"/></svg><span data-i="tr2">Real customers, real reviews on Google</span></li>
   </ul>
 </div>
-<nav class="bnav" aria-label="Menu"><div><a href="#top" data-k="top" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg><span data-i="nv_home">Home</span></a><a href="#cars" data-k="cars"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15v-3l2.4-5h13.2L21 12v3z"/><circle cx="7.5" cy="16" r="2"/><circle cx="16.5" cy="16" r="2"/></svg><span data-i="nv_cars">Cars</span></a><a href="#help" data-k="help"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span data-i="nv_svc">Services</span></a><a href="#about" data-k="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c.8-4 4-6 8-6s7.2 2 8 6"/></svg><span data-i="nv_about">About</span></a><a class="wa" data-wa="m_hi" href="https://wa.me/6582658141" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 8 19.3z"/></svg><span>WhatsApp</span></a></div></nav>
+<nav class="bnav" aria-label="Menu"><div><a href="#top" data-k="top" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg><span data-i="nv_home">Home</span></a><a href="#about" data-k="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c.8-4 4-6 8-6s7.2 2 8 6"/></svg><span data-i="nv_about">About</span></a><a href="#cars" data-k="cars"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15v-3l2.4-5h13.2L21 12v3z"/><circle cx="7.5" cy="16" r="2"/><circle cx="16.5" cy="16" r="2"/></svg><span data-i="nv_cars">Cars</span></a><a href="#help" data-k="help"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span data-i="nv_svc">Services</span></a><a class="wa" data-wa="m_hi" href="https://wa.me/6582658141" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 8 19.3z"/></svg><span>WhatsApp</span></a></div></nav>
 
 
 <style>
-#cars{background:var(--tint)}
+.about{display:grid;gap:18px}@media(min-width:900px){.about{grid-template-columns:1fr 1.6fr;gap:56px}}
+.about .bio{margin:0 0 22px;font-size:clamp(19px,2.2vw,22px);line-height:1.5;max-width:46ch;font-weight:500;color:var(--navy)}
+.vals{list-style:none;padding:0;margin:0;display:grid;gap:0 32px}@media(min-width:700px){.vals{grid-template-columns:1fr 1fr}}
+.vals li{display:grid;grid-template-columns:30px 1fr;padding:14px 0;border-top:1px solid var(--line)}
+.vals svg{width:22px;height:22px;color:var(--green);margin-top:2px}
+.vals b{display:block;font-weight:600;color:var(--navy)}.vals span{color:var(--mute);font-size:15px}
+</style>
+<section id="about" data-nav="about">
+  <div class="w about">
+    <h2 data-i="ab_h">About me</h2>
+    <div>
+      <p class="bio" data-i="bio1">I don't do hard selling. I give honest advice, sort out what's in the way, and help you get a car that's right for you.</p>
+      <ul class="vals" id="vals"></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+#handovers{background:var(--tint)}
+.ghead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}.ghead .lead{margin-bottom:0}
+.nav2{display:flex;gap:8px}.nav2 button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--navy);font:inherit;font-size:20px;cursor:pointer}
+.trk{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 16px 8px;margin:0 -16px;scrollbar-width:none}.trk::-webkit-scrollbar{display:none}
+.trk figure{flex:0 0 min(76%,320px);scroll-snap-align:start;margin:0;border-radius:18px;overflow:hidden;background:#fff}
+.trk img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.gr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px}
+</style>
+<section id="handovers" data-nav="about">
+  <div class="w">
+    <div class="ghead">
+      <div><h2 data-i="hv_h">Recent handovers</h2><p class="lead" data-i="hv_p">Some of the customers who collected their cars with me.</p></div>
+      <div class="nav2"><button id="gp" aria-label="Previous photo">←</button><button id="gn" aria-label="Next photo">→</button></div>
+    </div>
+    <div class="trk" id="trk" tabindex="0" aria-label="Customer handover photos"></div>
+    <div class="gr">
+      <a class="btn b-navy" href="https://g.page/r/CawWfPWEK4y6EAE" target="_blank" rel="noopener" data-i="rv_read">Read my Google reviews</a>
+      <a class="btn b-line" href="https://g.page/r/CawWfPWEK4y6EAE/review" target="_blank" rel="noopener" data-i="rv_write">Bought from me? Leave a review</a>
+    </div>
+  </div>
+</section>
+
+<style>
+#cars{background:#fff}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
 .filters button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--navy);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
@@ -148,6 +191,7 @@ body{padding-bottom:78px}
 </section>
 
 <style>
+#help{background:var(--tint)}
 .tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(46%,170px),1fr));gap:10px;margin-bottom:16px}
 .tabs button{display:flex;align-items:center;gap:12px;text-align:start;min-height:64px;padding:12px 16px;border-radius:16px;border:1.5px solid var(--line);background:#fff;color:var(--navy);font:inherit;font-weight:600;font-size:16px;cursor:pointer;line-height:1.25}
 .tabs svg{width:24px;height:24px;flex:none}
@@ -325,46 +369,7 @@ body{padding-bottom:78px}
   </div>
 </section>
 
-<style>
-.about{display:grid;gap:18px}@media(min-width:900px){.about{grid-template-columns:1fr 1.6fr;gap:56px}}
-.about .bio{margin:0 0 22px;font-size:clamp(19px,2.2vw,22px);line-height:1.5;max-width:46ch;font-weight:500;color:var(--navy)}
-.vals{list-style:none;padding:0;margin:0;display:grid;gap:0 32px}@media(min-width:700px){.vals{grid-template-columns:1fr 1fr}}
-.vals li{display:grid;grid-template-columns:30px 1fr;padding:14px 0;border-top:1px solid var(--line)}
-.vals svg{width:22px;height:22px;color:var(--green);margin-top:2px}
-.vals b{display:block;font-weight:600;color:var(--navy)}.vals span{color:var(--mute);font-size:15px}
-</style>
-<section id="about" data-nav="about">
-  <div class="w about">
-    <h2 data-i="ab_h">About me</h2>
-    <div>
-      <p class="bio" data-i="bio1">I don't do hard selling. I give honest advice, sort out what's in the way, and help you get a car that's right for you.</p>
-      <ul class="vals" id="vals"></ul>
-    </div>
-  </div>
-</section>
 
-<style>
-#handovers{background:var(--tint)}
-.ghead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}.ghead .lead{margin-bottom:0}
-.nav2{display:flex;gap:8px}.nav2 button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--navy);font:inherit;font-size:20px;cursor:pointer}
-.trk{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 16px 8px;margin:0 -16px;scrollbar-width:none}.trk::-webkit-scrollbar{display:none}
-.trk figure{flex:0 0 min(76%,320px);scroll-snap-align:start;margin:0;border-radius:18px;overflow:hidden;background:#fff}
-.trk img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
-.gr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px}
-</style>
-<section id="handovers" data-nav="about">
-  <div class="w">
-    <div class="ghead">
-      <div><h2 data-i="hv_h">Recent handovers</h2><p class="lead" data-i="hv_p">Some of the customers who collected their cars with me.</p></div>
-      <div class="nav2"><button id="gp" aria-label="Previous photo">←</button><button id="gn" aria-label="Next photo">→</button></div>
-    </div>
-    <div class="trk" id="trk" tabindex="0" aria-label="Customer handover photos"></div>
-    <div class="gr">
-      <a class="btn b-navy" href="https://g.page/r/CawWfPWEK4y6EAE" target="_blank" rel="noopener" data-i="rv_read">Read my Google reviews</a>
-      <a class="btn b-line" href="https://g.page/r/CawWfPWEK4y6EAE/review" target="_blank" rel="noopener" data-i="rv_write">Bought from me? Leave a review</a>
-    </div>
-  </div>
-</section>
 
 <style>
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:22px;counter-reset:s}
@@ -374,7 +379,7 @@ body{padding-bottom:78px}
 .steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:600}
 .steps h3{font-size:18px}.steps p{margin:4px 0 0;color:var(--mute);font-size:15px}
 </style>
-<section id="steps" data-nav="about">
+<section id="steps" data-nav="help">
   <div class="w">
     <h2 data-i="st_h">How buying with me works</h2>
     <p class="lead" data-i="st_p">Four steps. No pressure at any of them.</p>
@@ -395,7 +400,7 @@ body{padding-bottom:78px}
 .foot .b-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
 .sig{grid-column:1/-1;border-top:1px solid #64666c;padding-top:18px;font-size:14px;color:#b7b9bd}
 </style>
-<footer class="foot" data-nav="about">
+<footer class="foot" data-nav="help">
   <section>
     <div class="w fg">
       <div>
@@ -425,12 +430,12 @@ const BANDS = { all: [0, Infinity], lo: [0, 60000], mid: [60000, 90000], hi: [90
 const SHOW = matchMedia('(max-width: 700px)').matches ? 3 : 6;
 
 const T = {
-  badge:["sgcarmart Premium Dealer 2027","sgcarmart 2027 Premium Dealer"],
+  aw_t:["Premium Dealer 2027","2027 Premium Dealer"], aw_s:["sgcarmart · Winner for 12 years","sgcarmart · 已获奖 12 年"],
   hi:["Hi, I'm Matt.","你好，我是 Matt。"], role:["Car sales consultant at Hua Yang","Hua Yang 华阳 · 汽车销售顾问"],
   intro:["Buying, selling or renewing your COE? WhatsApp me. I reply fast.","买车、卖车、续 COE？WhatsApp 我，回复很快。"],
   wa_btn:["WhatsApp me","WhatsApp 我"], see_cars:["See my cars","看我的车"], gr_s:["Google reviews","Google 评价"],
   copied:["Copied","已复制"], shop_cap:["Hua Yang showroom · #04-22 Carros Centre","Hua Yang 展厅 · #04-22 Carros Centre"],
-  tr0:["sgcarmart Premium Dealer, winner for 12 years","sgcarmart Premium Dealer，已获奖 12 年"], tr1:["Real showroom at #04-22 Carros Centre","Carros Centre #04-22 实体展厅"], tr2:["Real customers, real reviews on Google","真实客户，Google 上的真实评价"],
+  tr0:["No hard selling, just honest advice","不硬卖，只给实在的建议"], tr1:["Real showroom at #04-22 Carros Centre","Carros Centre #04-22 实体展厅"], tr2:["Real customers, real reviews on Google","真实客户，Google 上的真实评价"],
   nv_home:["Home","首页"], nv_cars:["Cars","车源"], nv_svc:["Services","服务"], nv_about:["About","关于我"],
   n_cars:["Cars","车源"], n_book:["Free consultation","免费咨询"], n_trade:["Trade-in","旧车估价"], n_coe:["COE renewal","续 COE"], n_loan:["Monthly instalment","算月供"], n_ask:["Ask me","问我"],
   ab_h:["About me","关于我"],
