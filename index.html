@@ -80,7 +80,7 @@ h1{font-size:clamp(40px,7.4vw,64px);line-height:1.03;font-weight:700;letter-spac
           <a href="https://www.rednote.com/user/profile/67d55a6f000000000e01d963?xsec_token=ABu2_xrj-pk8p1ZNxHDRW3mdUd7oj5qWU7pLZu-b066MI%3D&amp;xsec_source=pc_user" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>小红书</a>
           <a href="https://g.page/r/CawWfPWEK4y6EAE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.2l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.6l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg><span data-i="gr_s">Google reviews</span></a>
           <a id="fb" hidden href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.2 6-5.2s5.4 1.8 6 5.2"/></svg>Facebook</a>
-          <a href="#" class="cp" style="border:0;cursor:pointer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>8265 8141</span></a>
+          <a href="tel:+6582658141" class="call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-i="call">Call</span>&nbsp;8265 8141</a>
         </div>
       </div>
       <figure class="shop">
@@ -251,6 +251,7 @@ body{padding-bottom:78px}
         <input type="radio" name="bkp" id="bk_hc" value="h"><label for="bk_hc" data-i="bk_hc">Free health check</label>
         <input type="radio" name="bkp" id="bk_l" value="l"><label for="bk_l" data-i="bk_l">Loan chat</label>
       </fieldset>
+      <div class="two" id="bk_info" hidden><div class="f"><label for="bk_pl" data-i="coe_pl">Plate number</label><input id="bk_pl" autocapitalize="characters" data-ip="pl_p" placeholder="e.g. SKA1234A"></div><div class="f"><label for="bk_km" data-i="coe_km">Mileage (km)</label><input id="bk_km" type="number" inputmode="numeric" min="0" step="1000" placeholder="120000"></div></div>
       <div class="f" id="bk_carf"><label for="bk_car" data-i="bk_car">Which car?</label><select id="bk_car"><option value="">Not sure yet</option></select></div>
       <div class="two">
         <div class="f"><label for="bk_d" data-i="bk_d">Date</label><input id="bk_d" type="date"></div>
@@ -261,6 +262,7 @@ body{padding-bottom:78px}
         <input type="radio" name="bkt" id="bt_a" value="a" checked><label for="bt_a" data-i="bt_a">Afternoon</label>
         <input type="radio" name="bkt" id="bt_e" value="e"><label for="bt_e" data-i="bt_e">Evening</label>
       </fieldset>
+      <p class="warn" id="bk_w" role="status"></p>
       <a class="btn b-go go" id="bk_send" href="https://wa.me/6582658141" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 8 19.3z"/></svg><span data-i="bk_send">Book on WhatsApp</span></a>
       <p class="tip">Hua Yang · 60 Jalan Lam Huat, #04-22 Carros Centre</p>
     </form>
@@ -306,7 +308,8 @@ body{padding-bottom:78px}
         <div class="n" id="coe_n">$0</div>
         <p id="coe_pm"></p>
       </div>
-      <div class="f"><label for="coe_pl" data-i="coe_pl">Plate number (optional)</label><input id="coe_pl" autocapitalize="characters"></div>
+      <div class="two"><div class="f"><label for="coe_pl" data-i="coe_pl">Plate number</label><input id="coe_pl" autocapitalize="characters" data-ip="pl_p" placeholder="e.g. SKA1234A"></div><div class="f"><label for="coe_km" data-i="coe_km">Mileage (km)</label><input id="coe_km" type="number" inputmode="numeric" min="0" step="1000" placeholder="120000"></div></div>
+      <p class="warn" id="coe_w" role="status"></p>
       <a class="btn b-go go" id="coe_send" href="https://wa.me/6582658141" target="_blank" rel="noopener" data-i="coe_send">Get an exact quote on WhatsApp</a>
       <p class="tip" data-i="coe_src">December 2026 PQP: Cat A $132,668, Cat B $131,323. PQP only, no service or inspection fees. The actual amount depends on the PQP in the month you renew. After a 5-year renewal, the car must be deregistered.</p>
     </div>
@@ -412,7 +415,7 @@ body{padding-bottom:78px}
         <a class="btn b-white" href="https://www.google.com/maps/search/?api=1&amp;query=Carros%20Centre%2060%20Jalan%20Lam%20Huat%20Singapore%20737869" target="_blank" rel="noopener" data-i="vi_map">Open in Google Maps</a>
         <a class="btn b-line" href="#book" data-i="n_book">Free consultation</a>
       </div>
-      <p class="sig">Matt · Hua Yang · +65 8265 8141</p>
+      <p class="sig">Matt · Hua Yang · <a href="tel:+6582658141" style="color:inherit">+65 8265 8141</a></p>
     </div>
   </section>
 </footer>
@@ -434,7 +437,7 @@ const T = {
   hi:["Hi, I'm Matt.","你好，我是 Matt。"], role:["Car sales consultant at Hua Yang","Hua Yang 华阳 · 汽车销售顾问"],
   intro:["Buying, selling or renewing your COE? WhatsApp me. I reply fast.","买车、卖车、续 COE？WhatsApp 我，回复很快。"],
   wa_btn:["WhatsApp me","WhatsApp 我"], see_cars:["See my cars","看我的车"], gr_s:["Google reviews","Google 评价"],
-  copied:["Copied","已复制"], shop_cap:["Hua Yang showroom · #04-22 Carros Centre","Hua Yang 展厅 · #04-22 Carros Centre"],
+  call:["Call","拨打"], shop_cap:["Hua Yang showroom · #04-22 Carros Centre","Hua Yang 展厅 · #04-22 Carros Centre"],
   tr0:["No hard selling, just honest advice","不硬卖，只给实在的建议"], tr1:["Real showroom at #04-22 Carros Centre","Carros Centre #04-22 实体展厅"], tr2:["Real customers, real reviews on Google","真实客户，Google 上的真实评价"],
   nv_home:["Home","首页"], nv_cars:["Cars","车源"], nv_svc:["Services","服务"], nv_about:["About","关于我"],
   n_cars:["Cars","车源"], n_book:["Free consultation","免费咨询"], n_trade:["Trade-in","旧车估价"], n_coe:["COE renewal","续 COE"], n_loan:["Monthly instalment","算月供"], n_ask:["Ask me","问我"],
@@ -468,7 +471,7 @@ const T = {
   coe_h:["COE renewal estimate","续 COE 估算"], coe_p:["A rough cost, based on the latest PQP.","按最新的 PQP 粗略估算。"],
   coe_cat:["Your car's category","车的类别"], cat_a:["Cat A","A 类"], cat_a_d:["Up to 1,600cc and 130bhp","1,600cc 及 130bhp 以下"], cat_b:["Cat B","B 类"], cat_b_d:["Above 1,600cc or 130bhp","1,600cc 或 130bhp 以上"],
   coe_per:["Renew for","续期"], p10:["10 years","10 年"], p10_d:["Full PQP. Can renew again later.","全额 PQP，之后可以再续。"], p5:["5 years","5 年"], p5_d:["Half the PQP. One time only.","一半 PQP，只能续一次。"],
-  coe_out:["Estimated renewal cost","预计续 COE 费用"], coe_pl:["Plate number (optional)","车牌（选填）"], coe_send:["Get an exact quote on WhatsApp","用 WhatsApp 要准确报价"],
+  coe_out:["Estimated renewal cost","预计续 COE 费用"], coe_pl:["Plate number","车牌"], coe_km:["Mileage (km)","里程（公里）"], pl_p:["e.g. SKA1234A","例如：SKA1234A"], need_pk:["Please fill in your plate number and mileage so I can quote you.","请填写车牌和里程，我才能给你报价。"], coe_send:["Get an exact quote on WhatsApp","用 WhatsApp 要准确报价"],
   coe_src:["December 2026 PQP: Cat A $132,668, Cat B $131,323. PQP only, no service or inspection fees. The actual amount depends on the PQP in the month you renew. After a 5-year renewal, the car must be deregistered.","2026 年 12 月 PQP：A 类 $132,668，B 类 $131,323。只含 PQP，不含服务或检验费用。实际金额以续期当月的 PQP 为准。续 5 年的车，到期后必须注销。"],
   ln_h:["Monthly instalment","算月供"], ln_p:["A rough figure. I'll confirm the exact numbers for your car.","先看个大概，具体数字我再帮你确认。"],
   f_pr:["Car price ($)","车价（$）"], f_coe:["COE left","COE 剩余"], yrs:["years","年"], mths:["months","个月"],
@@ -562,14 +565,19 @@ function openTab(id, scroll) {
 function book() {
   const p = $('input[name=bkp]:checked').value, tm = $('input[name=bkt]:checked').value;
   $('#bk_carf').hidden = p !== 'v';
+  const needCar = ['t', 'c', 'h'].includes(p);
+  $('#bk_info').hidden = !needCar;
+  const bpl = $('#bk_pl').value.trim().toUpperCase(), bkm = $('#bk_km').value.trim();
+  if (!needCar || (bpl && bkm)) $('#bk_w').textContent = '';
+  const carLines = needCar ? (zh() ? `\n车牌：${bpl || '___'}\n里程：${bkm ? Number(bkm).toLocaleString('en-SG') + ' km' : '___'}` : `\nPlate: ${bpl || '___'}\nMileage: ${bkm ? Number(bkm).toLocaleString('en-SG') + ' km' : '___'}`) : '';
   const ci = $('#bk_car').value, car = p === 'v' && ci !== '' && CARS[+ci] ? carName(CARS[+ci]) : '';
   const dv = $('#bk_d').value;
   const ds = dv ? new Date(dv + 'T00:00').toLocaleDateString(zh() ? 'zh-SG' : 'en-SG', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : '___';
   const what = t({ v: 'bk_v', t: 'bk_t', c: 'bk_c', h: 'bk_hc', l: 'bk_l' }[p]) + (car ? ' (' + car + ')' : '');
   const n = $('#bk_n').value.trim();
   const msg = zh()
-    ? `Hi Matt，我想预约免费咨询，地点 Carros Centre #04-22 华阳。\n预约：${what}\n日期：${ds}\n时间：${t('bt_' + tm)}${n ? '\n名字：' + n : ''}\n请确认，谢谢！`
-    : `Hi Matt, I'd like to book a free consultation at Hua Yang, #04-22 Carros Centre.\nFor: ${what}\nDate: ${ds}\nTime: ${t('bt_' + tm)}${n ? '\nName: ' + n : ''}\nPlease confirm, thanks!`;
+    ? `Hi Matt，我想预约免费咨询，地点 Carros Centre #04-22 华阳。\n预约：${what}${carLines}\n日期：${ds}\n时间：${t('bt_' + tm)}${n ? '\n名字：' + n : ''}\n请确认，谢谢！`
+    : `Hi Matt, I'd like to book a free consultation at Hua Yang, #04-22 Carros Centre.\nFor: ${what}${carLines}\nDate: ${ds}\nTime: ${t('bt_' + tm)}${n ? '\nName: ' + n : ''}\nPlease confirm, thanks!`;
   $('#bk_send').href = wa(msg);
 }
 function trade() {
@@ -588,10 +596,12 @@ function coe() {
   const amt = yrs === 5 ? PQP[cat] / 2 : PQP[cat];
   $('#coe_n').textContent = money(amt);
   $('#coe_pm').textContent = zh() ? `平均每月约 ${money(amt / (yrs * 12))}，共 ${yrs} 年` : `About ${money(amt / (yrs * 12))} a month over ${yrs} years`;
-  const pl = $('#coe_pl').value.trim().toUpperCase(), mon = PQP.month[zh() ? 1 : 0];
+  const pl = $('#coe_pl').value.trim().toUpperCase(), kmv = $('#coe_km').value.trim(), mon = PQP.month[zh() ? 1 : 0];
+  const kmTxt = kmv ? Number(kmv).toLocaleString('en-SG') + ' km' : '___';
+  if (pl && kmv) $('#coe_w').textContent = '';
   $('#coe_send').href = wa(zh()
-    ? `Hi Matt，我想续 COE。\n车牌：${pl || '___'}\n类别：${cat} 类，续 ${yrs} 年\n网页估算：${money(amt)}（${mon} PQP）\n可以帮我报个准确价格吗？`
-    : `Hi Matt, I'd like to renew my COE.\nPlate: ${pl || '___'}\nCategory ${cat}, ${yrs} years\nPage estimate: ${money(amt)} (${mon} PQP)\nCan you give me an exact quote?`);
+    ? `Hi Matt，我想续 COE。\n车牌：${pl || '___'}\n里程：${kmTxt}\n类别：${cat} 类，续 ${yrs} 年\n网页估算：${money(amt)}（${mon} PQP）\n可以帮我报个准确价格吗？`
+    : `Hi Matt, I'd like to renew my COE.\nPlate: ${pl || '___'}\nMileage: ${kmTxt}\nCategory ${cat}, ${yrs} years\nPage estimate: ${money(amt)} (${mon} PQP)\nCan you give me an exact quote?`);
 }
 let downTouched = false;
 function loan() {
@@ -650,6 +660,12 @@ document.addEventListener('click', e => {
 });
 for (const [id, fn] of [['#book', book], ['#tradein', trade], ['#coe', coe], ['#ask', ask]]) for (const x of ['input', 'change']) $(id).addEventListener(x, fn);
 $$('form').forEach(f => f.addEventListener('submit', e => e.preventDefault()));
+const needFields = (e, ids, warn) => {
+  const empty = ids.map(id => $(id)).find(el => !el.value.trim());
+  if (empty) { e.preventDefault(); $(warn).textContent = t('need_pk'); empty.focus(); }
+};
+$('#coe_send').addEventListener('click', e => needFields(e, ['#coe_pl', '#coe_km'], '#coe_w'));
+$('#bk_send').addEventListener('click', e => { if (!$('#bk_info').hidden) needFields(e, ['#bk_pl', '#bk_km'], '#bk_w'); });
 $('#dp').addEventListener('input', () => { downTouched = $('#dp').value !== ''; });
 for (const id of ['#pr', '#cy', '#cm', '#omv', '#dp', '#rt']) for (const x of ['input', 'change']) $(id).addEventListener(x, loan);
 $('#bk_d').min = localDate(new Date());
@@ -664,12 +680,6 @@ $('#carlist').addEventListener('click', e => {
     downTouched = false; loan(); openTab('loan', true);
   }
 });
-$$('.cp').forEach(a => a.addEventListener('click', async e => {
-  e.preventDefault();
-  const s = a.querySelector('span');
-  try { await navigator.clipboard.writeText('+65 8265 8141'); s.textContent = t('copied'); } catch (err) {}
-  setTimeout(() => { s.textContent = '8265 8141'; }, 1800);
-}));
 
 const trk = $('#trk');
 for (const [k, i] of ORDER.entries()) {
