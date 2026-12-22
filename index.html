@@ -147,11 +147,26 @@ body{padding-bottom:78px}
 .trk figure{flex:0 0 min(76%,320px);scroll-snap-align:start;margin:0;border-radius:18px;overflow:hidden;background:#fff}
 .trk img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
 .gr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px}
+.revs{display:grid;gap:12px}@media(min-width:760px){.revs{grid-template-columns:1fr 1fr;gap:16px}}
+.rv{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 2px rgba(0,0,0,.03),0 8px 24px -14px rgba(0,0,0,.1)}
+.rv .st{color:#f4b400;font-size:18px;letter-spacing:2px;line-height:1}
+.rv blockquote{margin:0;font-size:16px;line-height:1.55;color:var(--ink)}.rv blockquote b{color:var(--head);font-weight:700;background:linear-gradient(transparent 62%,#ffe1e3 0)}
+.rv .tr{font-size:13px;color:var(--mute);margin-top:-4px}
+.rv figcaption{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:4px}
+.rv .av{width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;flex:none}
+.rv figcaption b{display:block;font-size:15px;color:var(--head)}.rv figcaption small{display:block;font-size:13px;color:var(--mute)}
+.rmore{margin-top:12px;min-height:44px;font-size:15px}@media(min-width:760px){.rmore{display:none}}
+@media(max-width:759px){.revs:not(.open) .x{display:none}}
+.hvh{margin-top:44px}.hvh h3{font-size:24px;margin-bottom:6px}
 </style>
 <section id="handovers" data-nav="about">
   <div class="w">
-    <div class="ghead">
-      <div><h2 data-i="hv_h">Recent handovers</h2><p class="lead" data-i="hv_p">Some of the customers who collected their cars with me.</p></div>
+    <h2 data-i="rv_h">What customers say</h2>
+    <p class="lead" data-i="rv_p">Real reviews on Google from customers who bought a car from me.</p>
+    <div class="revs" id="revs"></div>
+    <button class="btn b-line rmore" id="rmore" type="button" aria-expanded="false"></button>
+    <div class="ghead hvh">
+      <div><h3 data-i="hv_h">Recent handovers</h3><p class="lead" data-i="hv_p">Some of the customers who collected their cars with me.</p></div>
       <div class="nav2"><button id="gp" aria-label="Previous photo">←</button><button id="gn" aria-label="Next photo">→</button></div>
     </div>
     <div class="trk" id="trk" tabindex="0" aria-label="Customer handover photos"></div>
@@ -427,6 +442,19 @@ const WA = '6582658141';
 const FB = 'https://www.facebook.com/profile.php?id=61595767116672';
 const ORDER = [5, 9, 6, 7, 10, 2, 8, 11, 3, 4, 1]; // handover photos img/h1..h11.jpg, Hua Yang ones first
 const VALS = ['v1', 'v2', 'v3', 'v4', 'v5', 'v6'];
+// Real 5-star Google reviews, word for word. **…** = highlighted part.
+const REVIEWS = [
+  { n: 'Leonard K.', car: ['Bought a Mercedes CLA 180', '买了 Mercedes CLA 180'],
+    t: 'Bought my CLA 180 from Matt and had a great experience. He was **very patient and honest** when explaining everything about the car. The transaction was quick, and I managed to collect my car within 2 working days. The whole process was smooth and hassle-free. Thanks Matt for the great service! Definitely recommend him to anyone looking to buy a car.' },
+  { n: 'Valence N.', car: ['Bought a Mercedes CLA 200', '买了 Mercedes CLA 200'],
+    t: 'Just collected my Mercedes CLA200 from Huayang and the whole experience was smooth from start to finish. Elvy & Matt was patient, **explained everything clearly and never pushed**. Paperwork and handover were quick and hassle-free. Highly recommend!' },
+  { n: 'Gu X.',
+    t: 'Matt & Elvy were very patient, explaining every cost clearly and offering fair prices with **no hidden fees**. The entire process from viewing the car to taking delivery went smoothly. Their company is reputable and trustworthy. Highly recommend them to friends!',
+    zh: 'Matt & Elvy 很有耐心，每一项费用都讲得很清楚，价格公道，**没有隐藏收费**。从看车到交车都很顺利，公司也有规模，值得信赖。强烈推荐给朋友！' },
+  { n: 'Drako C.',
+    t: 'Great and pleasant experience in buying a car from Elvy and Matt. Service was top notch too and they really ensure **all details are covered before handing over the vehicle**. Kudos!' },
+];
+let revOpen = false;
 const TABS = ['book', 'tradein', 'coe', 'loan', 'ask'];
 const PQP = { A: 132668, B: 131323, month: ['December 2026', '2026 年 12 月'] };
 const BANDS = { all: [0, Infinity], lo: [0, 60000], mid: [60000, 90000], hi: [90000, Infinity] };
@@ -490,6 +518,8 @@ const T = {
   a1:["MAS rules let you borrow up to 70% of the price if the car's OMV is $20,000 or less, and up to 60% if it's higher. So you'll need at least 30% or 40% down. Loans go up to 7 years, and for a used car I end the loan 1 month before the COE runs out.","按 MAS 规定，OMV 在 $20,000 或以下的车最多可贷车价的 70%，以上的最多 60%，所以首期至少 30% 或 40%。贷款最长 7 年；二手车的话，我会让贷款在 COE 到期前 1 个月结束。"],
   q2:["Can I trade in my current car?","可以以旧换新吗？"], a2:["Yes. Use the trade-in form above, or WhatsApp me your plate number and mileage.","可以。用上面的旧车估价，或者 WhatsApp 发我车牌和里程。"],
   q3:["My COE is expiring soon. Can you help?","我的 COE 快到期了，可以帮忙吗？"], a3:["Yes, Hua Yang does COE renewal. Send me your plate number and I'll quote you based on the current PQP.","可以，华阳有做续 COE。发我车牌，我按最新的 PQP 给你报价。"],
+  rv_h:["What customers say","客户怎么说"], rv_p:["Real reviews on Google from customers who bought a car from me.","跟我买过车的客户在 Google 上留的真实评价。"],
+  rv_more:["More reviews","更多评价"], rv_less:["Fewer reviews","收起评价"], rv_tr:["Translated from Chinese by Google","Google 由中文翻译"], rv_g:["Google review","Google 评价"],
   hv_h:["Recent handovers","最近交车"], hv_p:["Some of the customers who collected their cars with me.","一些跟我提车的客户。"],
   rv_read:["Read my Google reviews","看我的 Google 评价"], rv_write:["Bought from me? Leave a review","跟我买过车？留个评价吧"],
   st_h:["How buying with me works","跟我买车怎么走"], st_p:["Four steps. No pressure at any of them.","四个步骤，每一步都没有压力。"],
@@ -636,6 +666,22 @@ function ask() {
   $('#send').href = wa(full);
 }
 
+/* ---------- reviews ---------- */
+function renderReviews() {
+  const hl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+  $('#revs').innerHTML = REVIEWS.map((r, i) => {
+    const showZh = zh() && r.zh, tr = !zh() && r.zh;
+    const sub = r.car ? r.car[zh() ? 1 : 0] : t('rv_g');
+    return `<figure class="rv${i > 1 ? ' x' : ''}"><div class="st" role="img" aria-label="5 out of 5 stars">★★★★★</div>`
+      + `<blockquote${showZh ? ' lang="zh"' : (zh() ? ' lang="en"' : '')}>${hl(showZh ? r.zh : r.t)}</blockquote>`
+      + (tr ? `<div class="tr">${esc(t('rv_tr'))}</div>` : '')
+      + `<figcaption><span class="av" aria-hidden="true">${esc(r.n[0])}</span><span><b>${esc(r.n)}</b><small>${esc(sub)}</small></span></figcaption></figure>`;
+  }).join('');
+  $('#revs').classList.toggle('open', revOpen);
+  $('#rmore').textContent = t(revOpen ? 'rv_less' : 'rv_more');
+  $('#rmore').setAttribute('aria-expanded', String(revOpen));
+}
+
 /* ---------- language ---------- */
 function setLang(l) {
   lang = l;
@@ -646,7 +692,7 @@ function setLang(l) {
   $$('[data-ip]').forEach(e => { e.placeholder = t(e.dataset.ip); });
   $$('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === l)));
   $$('[data-wa]').forEach(a => { a.href = wa(t(a.dataset.wa)); });
-  renderCars(); fillCarSelect();
+  renderReviews(); renderCars(); fillCarSelect();
   book(); trade(); coe(); loan(); ask();
 }
 
@@ -680,6 +726,8 @@ $('#carlist').addEventListener('click', e => {
     downTouched = false; loan(); openTab('loan', true);
   }
 });
+
+$('#rmore').addEventListener('click', () => { revOpen = !revOpen; renderReviews(); if (!revOpen) $('#handovers').scrollIntoView({ behavior: 'smooth' }); });
 
 const trk = $('#trk');
 for (const [k, i] of ORDER.entries()) {
