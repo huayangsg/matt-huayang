@@ -578,7 +578,7 @@ function renderCars() {
     const f2 = [c.depre ? fill('depre', { x: money(c.depre) }) : '', c.owners ? (c.owners === 1 ? t('own1') : fill('ownN', { n: c.owners })) : ''].filter(Boolean).join(' · ');
     const link = /^https:\/\/www\.sgcarmart\.com\//.test(c.url || '') ? `<a class="lk" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(t('c_more'))} ↗</a>` : '';
     const ok = /^https:\/\/i\.i-sgcm\.com\/cars_used\/\d{6}\/\d+_1b\.jpg$/.test(c.img || '');
-    const ph = ok ? `<a class="ph" href="${esc(c.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(c.img)}" srcset="${esc(c.img.replace('_1b.jpg', '_1.jpg'))} 300w, ${esc(c.img)} 1024w" sizes="(max-width: 700px) 92vw, 360px" alt="" loading="lazy" referrerpolicy="no-referrer" width="1024" height="768"></a>` : '';
+    const ph = ok ? `<a class="ph" href="${esc(c.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(c.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" width="1024" height="768"></a>` : '';
     return `<article class="car">${ph}
       <div class="mk">${esc(c.brand)}${c.consignment ? ' · ' + esc(t('consign')) : ''}</div>
       <h3>${esc(c.model)}</h3>
