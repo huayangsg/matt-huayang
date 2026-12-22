@@ -122,8 +122,15 @@ body{padding-bottom:78px}
 
 
 <style>
-.about{display:grid;gap:18px}@media(min-width:900px){.about{grid-template-columns:1fr 1.6fr;gap:56px}}
-.about .bio{margin:0 0 22px;font-size:clamp(19px,2.2vw,22px);line-height:1.5;max-width:46ch;font-weight:500;color:var(--navy)}
+.about{display:grid;gap:18px;grid-template-areas:"h" "b" "v" "l"}
+@media(min-width:900px){.about{grid-template-columns:1fr 1.6fr;grid-template-areas:"h b" "v l";gap:18px 56px;align-items:start}}
+.about>h2{grid-area:h}.about>.bio{grid-area:b}.about>.vid{grid-area:v}.about>.vals{grid-area:l}
+.vid{display:flex;gap:16px;align-items:center;margin:0 0 8px}
+.vid video{width:150px;aspect-ratio:9/16;height:auto;border-radius:16px;background:#111;object-fit:cover;flex:none;box-shadow:0 10px 28px -14px rgba(0,0,0,.45)}
+@media(min-width:900px){.vid video{width:180px}}
+.vid b{display:block;font-size:19px;color:var(--head);line-height:1.25}.vid span{display:block;color:var(--ink);font-size:15px;margin:6px 0}
+.vid small{display:block;color:var(--mute);font-size:13px;margin-bottom:12px}.vid .btn{min-height:44px;padding:0 16px;font-size:15px;white-space:normal;text-align:center}
+.about .bio{margin:0 0 4px;font-size:clamp(19px,2.2vw,22px);line-height:1.5;max-width:46ch;font-weight:500;color:var(--navy)}
 .vals{list-style:none;padding:0;margin:0;display:grid;gap:0 32px}@media(min-width:700px){.vals{grid-template-columns:1fr 1fr}}
 .vals li{display:grid;grid-template-columns:30px 1fr;padding:14px 0;border-top:1px solid var(--line)}
 .vals svg{width:22px;height:22px;color:var(--green);margin-top:2px}
@@ -132,10 +139,12 @@ body{padding-bottom:78px}
 <section id="about" data-nav="about">
   <div class="w about">
     <h2 data-i="ab_h">About me</h2>
-    <div>
-      <p class="bio" data-i="bio1">I don't do hard selling. I give honest advice, sort out what's in the way, and help you get a car that's right for you.</p>
-      <ul class="vals" id="vals"></ul>
+    <p class="bio" data-i="bio1">I don't do hard selling. I give honest advice, sort out what's in the way, and help you get a car that's right for you.</p>
+    <div class="vid">
+      <video src="img/coe-ad.mp4" poster="img/coe-ad.jpg" controls playsinline preload="none" width="720" height="1280" aria-label="Matt's 36-second video on COE renewal"></video>
+      <div><b data-i="vd_h">COE expiring soon?</b><span data-i="vd_p">In 36 seconds: renew 5 years, 10 years, or change car. Free car health check if your COE ends within 12 months.</span><small data-i="vd_s">Has sound · Chinese with English subtitles</small><a class="btn b-line" href="#coe" data-i="vd_cta">Get a COE quote</a></div>
     </div>
+    <ul class="vals" id="vals"></ul>
   </div>
 </section>
 
@@ -147,22 +156,17 @@ body{padding-bottom:78px}
 .trk figure{flex:0 0 min(76%,320px);scroll-snap-align:start;margin:0;border-radius:18px;overflow:hidden;background:#fff}
 .trk img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
 .gr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px}
-.revs{display:grid;gap:12px}@media(min-width:760px){.revs{grid-template-columns:1fr 1fr;gap:16px}}
-.rv{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 2px rgba(0,0,0,.03),0 8px 24px -14px rgba(0,0,0,.1)}
-.rv .st{color:#f4b400;font-size:18px;letter-spacing:2px;line-height:1}
-.rv blockquote{margin:0;font-size:16px;line-height:1.55;color:var(--ink)}.rv blockquote b{color:var(--head);font-weight:700;background:linear-gradient(transparent 62%,#ffe1e3 0)}
-.rv .tr{font-size:13px;color:var(--mute);margin-top:-4px}
-.rv figcaption{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:4px}
-.rv .av{width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;flex:none}
-.rv figcaption b{display:block;font-size:15px;color:var(--head)}.rv figcaption small{display:block;font-size:13px;color:var(--mute)}
-.rmore{margin-top:12px;min-height:44px;font-size:15px}@media(min-width:760px){.rmore{display:none}}
+.revs{column-width:330px;column-gap:16px}
+.shot{display:block;break-inside:avoid;margin:0 0 14px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.03),0 8px 24px -14px rgba(0,0,0,.12)}
+.shot img{display:block;width:100%;height:auto}
+.rmore{margin-top:0;min-height:44px;font-size:15px}@media(min-width:760px){.rmore{display:none}}
 @media(max-width:759px){.revs:not(.open) .x{display:none}}
 .hvh{margin-top:44px}.hvh h3{font-size:24px;margin-bottom:6px}
 </style>
 <section id="handovers" data-nav="about">
   <div class="w">
     <h2 data-i="rv_h">What customers say</h2>
-    <p class="lead" data-i="rv_p">Real reviews on Google from customers who bought a car from me.</p>
+    <p class="lead" data-i="rv_p">Screenshots of real reviews on Google. Tap one to see them all.</p>
     <div class="revs" id="revs"></div>
     <button class="btn b-line rmore" id="rmore" type="button" aria-expanded="false"></button>
     <div class="ghead hvh">
@@ -442,17 +446,12 @@ const WA = '6582658141';
 const FB = 'https://www.facebook.com/profile.php?id=61595767116672';
 const ORDER = [5, 9, 6, 7, 10, 2, 8, 11, 3, 4, 1]; // handover photos img/h1..h11.jpg, Hua Yang ones first
 const VALS = ['v1', 'v2', 'v3', 'v4', 'v5', 'v6'];
-// Real 5-star Google reviews, word for word. **…** = highlighted part.
+// Screenshots of real 5-star Google reviews (text re-wrapped to phone width, words unchanged).
 const REVIEWS = [
-  { n: 'Leonard K.', car: ['Bought a Mercedes CLA 180', '买了 Mercedes CLA 180'],
-    t: 'Bought my CLA 180 from Matt and had a great experience. He was **very patient and honest** when explaining everything about the car. The transaction was quick, and I managed to collect my car within 2 working days. The whole process was smooth and hassle-free. Thanks Matt for the great service! Definitely recommend him to anyone looking to buy a car.' },
-  { n: 'Valence N.', car: ['Bought a Mercedes CLA 200', '买了 Mercedes CLA 200'],
-    t: 'Just collected my Mercedes CLA200 from Huayang and the whole experience was smooth from start to finish. Elvy & Matt was patient, **explained everything clearly and never pushed**. Paperwork and handover were quick and hassle-free. Highly recommend!' },
-  { n: 'Gu X.',
-    t: 'Matt & Elvy were very patient, explaining every cost clearly and offering fair prices with **no hidden fees**. The entire process from viewing the car to taking delivery went smoothly. Their company is reputable and trustworthy. Highly recommend them to friends!',
-    zh: 'Matt & Elvy 很有耐心，每一项费用都讲得很清楚，价格公道，**没有隐藏收费**。从看车到交车都很顺利，公司也有规模，值得信赖。强烈推荐给朋友！' },
-  { n: 'Drako C.',
-    t: 'Great and pleasant experience in buying a car from Elvy and Matt. Service was top notch too and they really ensure **all details are covered before handing over the vehicle**. Kudos!' },
+  ['leonard', 356, 289, 'Leonard Koh, 5 stars: Bought my CLA 180 from Matt and had a great experience. He was very patient and honest when explaining everything about the car. The transaction was quick, and I managed to collect my car within 2 working days. The whole process was smooth and hassle-free. Thanks Matt for the great service! Definitely recommend him to anyone looking to buy a car.'],
+  ['valence', 356, 245, 'Valence Neoh, 5 stars: Just collected my Mercedes CLA200 from Huayang and the whole experience was smooth from start to finish. Elvy & Matt was patient, explained everything clearly and never pushed. Paperwork and handover were quick and hassle-free. Highly recommend!'],
+  ['gu', 356, 355, 'gu xuyue, 5 stars: Matt & Elvy were very patient, explaining every cost clearly and offering fair prices with no hidden fees. The entire process from viewing the car to taking delivery went smoothly. Their company is reputable and trustworthy. Highly recommend them to friends!'],
+  ['drako', 356, 201, 'Drako Chia, 5 stars: Great and pleasant experience in buying a car from Elvy and Matt. Service was top notch too and they really ensure all details are covered before handing over the vehicle. Kudos!'],
 ];
 let revOpen = false;
 const TABS = ['book', 'tradein', 'coe', 'loan', 'ask'];
@@ -518,8 +517,10 @@ const T = {
   a1:["MAS rules let you borrow up to 70% of the price if the car's OMV is $20,000 or less, and up to 60% if it's higher. So you'll need at least 30% or 40% down. Loans go up to 7 years, and for a used car I end the loan 1 month before the COE runs out.","按 MAS 规定，OMV 在 $20,000 或以下的车最多可贷车价的 70%，以上的最多 60%，所以首期至少 30% 或 40%。贷款最长 7 年；二手车的话，我会让贷款在 COE 到期前 1 个月结束。"],
   q2:["Can I trade in my current car?","可以以旧换新吗？"], a2:["Yes. Use the trade-in form above, or WhatsApp me your plate number and mileage.","可以。用上面的旧车估价，或者 WhatsApp 发我车牌和里程。"],
   q3:["My COE is expiring soon. Can you help?","我的 COE 快到期了，可以帮忙吗？"], a3:["Yes, Hua Yang does COE renewal. Send me your plate number and I'll quote you based on the current PQP.","可以，华阳有做续 COE。发我车牌，我按最新的 PQP 给你报价。"],
-  rv_h:["What customers say","客户怎么说"], rv_p:["Real reviews on Google from customers who bought a car from me.","跟我买过车的客户在 Google 上留的真实评价。"],
-  rv_more:["More reviews","更多评价"], rv_less:["Fewer reviews","收起评价"], rv_tr:["Translated from Chinese by Google","Google 由中文翻译"], rv_g:["Google review","Google 评价"],
+  vd_h:["COE expiring soon?","COE 快到期了？"], vd_p:["In 36 seconds: renew 5 years, 10 years, or change car. Free car health check if your COE ends within 12 months.","36 秒讲清楚：续 5 年、续 10 年，还是换车。COE 一年内到期，免费车况检查。"],
+  vd_s:["Has sound · Chinese with English subtitles","有声音 · 中文讲解，英文字幕"], vd_cta:["Get a COE quote","拿 COE 报价"],
+  rv_h:["What customers say","客户怎么说"], rv_p:["Screenshots of real reviews on Google. Tap one to see them all.","Google 上的真实评价截图，点一下可以看全部评价。"],
+  rv_more:["More reviews","更多评价"], rv_less:["Fewer reviews","收起评价"],
   hv_h:["Recent handovers","最近交车"], hv_p:["Some of the customers who collected their cars with me.","一些跟我提车的客户。"],
   rv_read:["Read my Google reviews","看我的 Google 评价"], rv_write:["Bought from me? Leave a review","跟我买过车？留个评价吧"],
   st_h:["How buying with me works","跟我买车怎么走"], st_p:["Four steps. No pressure at any of them.","四个步骤，每一步都没有压力。"],
@@ -668,15 +669,8 @@ function ask() {
 
 /* ---------- reviews ---------- */
 function renderReviews() {
-  const hl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
-  $('#revs').innerHTML = REVIEWS.map((r, i) => {
-    const showZh = zh() && r.zh, tr = !zh() && r.zh;
-    const sub = r.car ? r.car[zh() ? 1 : 0] : t('rv_g');
-    return `<figure class="rv${i > 1 ? ' x' : ''}"><div class="st" role="img" aria-label="5 out of 5 stars">★★★★★</div>`
-      + `<blockquote${showZh ? ' lang="zh"' : (zh() ? ' lang="en"' : '')}>${hl(showZh ? r.zh : r.t)}</blockquote>`
-      + (tr ? `<div class="tr">${esc(t('rv_tr'))}</div>` : '')
-      + `<figcaption><span class="av" aria-hidden="true">${esc(r.n[0])}</span><span><b>${esc(r.n)}</b><small>${esc(sub)}</small></span></figcaption></figure>`;
-  }).join('');
+  $('#revs').innerHTML = REVIEWS.map(([k, w, h, alt], i) =>
+    `<a class="shot${i > 1 ? ' x' : ''}" href="https://g.page/r/CawWfPWEK4y6EAE" target="_blank" rel="noopener"><img src="img/rv-${k}.png" width="${w}" height="${h}" alt="${esc(alt)}" loading="lazy"></a>`).join('');
   $('#revs').classList.toggle('open', revOpen);
   $('#rmore').textContent = t(revOpen ? 'rv_less' : 'rv_more');
   $('#rmore').setAttribute('aria-expanded', String(revOpen));
