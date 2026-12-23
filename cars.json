@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-23",
   "showroom": "Hua Yang, 60 Jalan Lam Huat #04-22 Carros Centre",
   "source": "https://www.sgcarmart.com/used-cars/listing?dl=2283 (cars whose link has dl=2283)",
   "cars": [
+    {
+      "brand": "BMW",
+      "model": "X1 sDrive18i xLine",
+      "price": 104588,
+      "reg": "Sep 2021",
+      "coeMonths": 57,
+      "km": 138201,
+      "owners": 1,
+      "depre": 16980,
+      "consignment": false,
+      "url": "https://www.sgcarmart.com/used-cars/info/bmw-x1-sdrive18i-xline-1538320/?dl=2283",
+      "img": "https://i.i-sgcm.com/cars_used/202609/1538320_1b.jpg"
+    },
+    {
+      "brand": "Lexus",
+      "model": "UX200 Executive",
+      "price": 65800,
+      "reg": "Feb 2019",
+      "coeMonths": 25,
+      "km": 90628,
+      "owners": 1,
+      "depre": 21010,
+      "consignment": false,
+      "url": "https://www.sgcarmart.com/used-cars/info/lexus-ux200-executive-1546368/?dl=2283",
+      "img": "https://i.i-sgcm.com/cars_used/202610/1546368_1b.jpg"
+    },
     {
       "brand": "Honda",
       "model": "Accord 1.5A VTEC Turbo Sunroof",
@@ -11,7 +37,7 @@
       "coeMonths": 32,
       "km": 137966,
       "owners": 2,
-      "depre": 18880,
+      "depre": 18930,
       "consignment": false,
       "url": "https://www.sgcarmart.com/used-cars/info/honda-accord-15a-vtec-1530691/?dl=2283",
       "img": "https://i.i-sgcm.com/cars_used/202608/1530691_1b.jpg"
@@ -24,7 +50,7 @@
       "coeMonths": 29,
       "km": 101000,
       "owners": 1,
-      "depre": 14530,
+      "depre": 14580,
       "consignment": false,
       "url": "https://www.sgcarmart.com/used-cars/info/volkswagen-golf-14a-tsi-1545098/?dl=2283",
       "img": "https://i.i-sgcm.com/cars_used/202610/1545098_1b.jpg"
@@ -50,7 +76,7 @@
       "coeMonths": 47,
       "km": 110233,
       "owners": 1,
-      "depre": 17850,
+      "depre": 17890,
       "consignment": false,
       "url": "https://www.sgcarmart.com/used-cars/info/mazda-cx-30-20a-elegance-1556025/?dl=2283",
       "img": "https://i.i-sgcm.com/cars_used/202612/1556025_1b.jpg"
@@ -63,7 +89,7 @@
       "coeMonths": 21,
       "km": 78000,
       "owners": 1,
-      "depre": 14870,
+      "depre": 14940,
       "consignment": false,
       "url": "https://www.sgcarmart.com/used-cars/info/volkswagen-touran-14a-tsi-1551388/?dl=2283",
       "img": "https://i.i-sgcm.com/cars_used/202611/1551388_1b.jpg"
@@ -76,7 +102,7 @@
       "coeMonths": 27,
       "km": 62443,
       "owners": 2,
-      "depre": 18750,
+      "depre": 18810,
       "consignment": false,
       "url": "https://www.sgcarmart.com/used-cars/info/mercedes-benz-gla-class-gla180-urban-1550630/?dl=2283",
       "img": "https://i.i-sgcm.com/cars_used/202611/1550630_1b.jpg"
@@ -89,7 +115,7 @@
       "coeMonths": 24,
       "km": 126256,
       "owners": 1,
-      "depre": 21100,
+      "depre": 21190,
       "consignment": false,
       "url": "https://www.sgcarmart.com/used-cars/info/mercedes-benz-e-class-e200-avantgarde-1557250/?dl=2283",
       "img": "https://i.i-sgcm.com/cars_used/202612/1557250_1b.jpg"
@@ -97,41 +123,15 @@
     {
       "brand": "Opel",
       "model": "Zafira Grand Tourer 1.4A Turbo",
-      "price": 40800,
+      "price": 38800,
       "reg": "Feb 2019",
       "coeMonths": 25,
       "km": 127679,
       "owners": 2,
-      "depre": 12740,
+      "depre": 11850,
       "consignment": false,
       "url": "https://www.sgcarmart.com/used-cars/info/opel-zafira-grand-tourer-1556894/?dl=2283",
       "img": "https://i.i-sgcm.com/cars_used/202612/1556894_1b.jpg"
-    },
-    {
-      "brand": "MG",
-      "model": "HS 1.5A Turbo Panoramic Roof",
-      "price": 71188,
-      "reg": "Oct 2020",
-      "coeMonths": 45,
-      "km": 115000,
-      "owners": 2,
-      "depre": 16090,
-      "consignment": false,
-      "url": "https://www.sgcarmart.com/used-cars/info/mg-hs-15a-turbo-1530929/?dl=2283",
-      "img": "https://i.i-sgcm.com/cars_used/202608/1530929_1b.jpg"
-    },
-    {
-      "brand": "BMW",
-      "model": "X1 sDrive18i xLine",
-      "price": 104888,
-      "reg": "Sep 2021",
-      "coeMonths": 57,
-      "km": 138201,
-      "owners": 1,
-      "depre": 17010,
-      "consignment": false,
-      "url": "https://www.sgcarmart.com/used-cars/info/bmw-x1-sdrive18i-xline-1538320/?dl=2283",
-      "img": "https://i.i-sgcm.com/cars_used/202609/1538320_1b.jpg"
     },
     {
       "brand": "Suzuki",
@@ -141,33 +141,20 @@
       "coeMonths": 45,
       "km": 58037,
       "owners": 2,
-      "depre": 20980,
+      "depre": 21020,
       "consignment": false,
       "url": "https://www.sgcarmart.com/used-cars/info/suzuki-jimny-sierra-15a-1550743/?dl=2283",
       "img": "https://i.i-sgcm.com/cars_used/202611/1550743_1b.jpg"
     },
     {
-      "brand": "Lexus",
-      "model": "UX200 Executive",
-      "price": 67000,
-      "reg": "Feb 2019",
-      "coeMonths": 25,
-      "km": 90628,
-      "owners": 1,
-      "depre": 21480,
-      "consignment": false,
-      "url": "https://www.sgcarmart.com/used-cars/info/lexus-ux200-executive-1546368/?dl=2283",
-      "img": "https://i.i-sgcm.com/cars_used/202610/1546368_1b.jpg"
-    },
-    {
       "brand": "MINI",
       "model": "One 1.5A 5DR",
-      "price": 84333,
+      "price": 109800,
       "reg": "Jul 2021",
       "coeMonths": 55,
       "km": 96000,
       "owners": 2,
-      "depre": 16210,
+      "depre": 21780,
       "consignment": false,
       "url": "https://www.sgcarmart.com/used-cars/info/mini-one-15a-5dr-1554847/?dl=2283",
       "img": "https://i.i-sgcm.com/cars_used/202611/1554847_1b.jpg"
@@ -180,7 +167,7 @@
       "coeMonths": 50,
       "km": 109000,
       "owners": 2,
-      "depre": 19200,
+      "depre": 19240,
       "consignment": false,
       "url": "https://www.sgcarmart.com/used-cars/info/volkswagen-tiguan-14a-tsi-1553636/?dl=2283",
       "img": "https://i.i-sgcm.com/cars_used/202611/1553636_1b.jpg"
@@ -188,12 +175,12 @@
     {
       "brand": "Mercedes-Benz",
       "model": "S500L Mild Hybrid AMG Line 4MATIC Premium Plus Executive",
-      "price": 338888,
+      "price": 348888,
       "reg": "May 2022",
       "coeMonths": 64,
       "km": 91000,
       "owners": 2,
-      "depre": 43790,
+      "depre": 45720,
       "consignment": false,
       "url": "https://www.sgcarmart.com/used-cars/info/mercedes-benz-s-class-s500l-mild-1514216/?dl=2283",
       "img": "https://i.i-sgcm.com/cars_used/202606/1514216_1b.jpg"
